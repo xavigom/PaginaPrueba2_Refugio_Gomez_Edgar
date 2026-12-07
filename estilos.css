@@ -1,0 +1,147 @@
+/* Estilos generales muy simples */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+/* Encabezado */
+.header {
+    background-color: #2E6F40; /* Verde naturaleza */
+    color: white;
+    padding: 1.2rem 0;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.header h1 {
+    font-size: 1.4rem;
+}
+
+.header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 1.2rem;
+    font-size: 0.95rem;
+}
+
+.header nav a:hover {
+    text-decoration: underline;
+}
+
+/* Portada */
+.hero {
+    background-color: #F4F1EA;
+    text-align: center;
+    padding: 4rem 0;
+}
+
+.hero h2 {
+    font-size: 2rem;
+    color: #2E6F40;
+    margin-bottom: 0.8rem;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 0 auto 1.5rem auto;
+}
+
+/* Botones */
+.btn, .btn-secundario {
+    display: inline-block;
+    background-color: #D96B27; /* Naranja cálido */
+    color: white;
+    padding: 0.7rem 1.4rem;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn-secundario {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+}
+
+.btn:hover, .btn-secundario:hover {
+    background-color: #B8561A;
+}
+
+/* Secciones */
+.section {
+    padding: 3.5rem 0;
+    text-align: center;
+}
+
+.section h2 {
+    color: #2E6F40;
+    margin-bottom: 1rem;
+}
+
+.bg-claro {
+    background-color: #F9F9F9;
+}
+
+/* Tarjetas de mascotas */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+    text-align: left;
+}
+
+.card {
+    background: white;
+    border: 1px solid #DDDDDD;
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 0.8rem;
+}
+
+.card h3 {
+    color: #2E6F40;
+    margin-bottom: 0.4rem;
+}
+
+/* Pie de página */
+.footer {
+    background-color: #263238;
+    color: white;
+    text-align: center;
+    padding: 3rem 0;
+}
+
+.footer h2 {
+    margin-bottom: 0.8rem;
+}
+
+.footer p {
+    margin-bottom: 0.4rem;
+    font-size: 0.95rem;
+}
