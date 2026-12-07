@@ -1,4 +1,4 @@
-/* Reseteo y configuración base */
+/* Paleta Vintage: Papel antiguo, verde bosque apagado y terracota */
 * {
     margin: 0;
     padding: 0;
@@ -10,8 +10,9 @@ html {
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    color: #333333;
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: #F4ECD8; /* Papel crema vintage */
+    color: #2F261D;            /* Tinta marrón oscura */
     line-height: 1.6;
 }
 
@@ -23,9 +24,10 @@ body {
 
 /* Encabezado */
 .header {
-    background-color: #2E6F40;
-    color: white;
-    padding: 1rem 0;
+    background-color: #3A5A40; /* Verde bosque retro */
+    color: #FAF6EC;
+    padding: 1.1rem 0;
+    border-bottom: 4px double #C5A880;
     position: sticky;
     top: 0;
     z-index: 10;
@@ -39,49 +41,71 @@ body {
 }
 
 .header h1 {
-    font-size: 1.35rem;
+    font-size: 1.4rem;
+    letter-spacing: 0.5px;
 }
 
 .header nav a {
-    color: white;
+    color: #FAF6EC;
     text-decoration: none;
     margin-left: 1.2rem;
-    font-size: 0.95rem;
+    font-family: 'Courier New', monospace;
+    font-size: 0.9rem;
+    text-transform: uppercase;
 }
 
 .header nav a:hover {
     text-decoration: underline;
+    color: #E6D3B3;
 }
 
 /* Portada */
 .hero {
-    background-color: #F4F1EA;
+    background-color: #EAE0C8;
     text-align: center;
-    padding: 4.5rem 0;
-    border-bottom: 1px solid #E2DDD2;
+    padding: 4rem 0;
+    border-bottom: 3px double #B0926A;
+}
+
+.hero-box {
+    border: 1px dashed #9C7E54;
+    padding: 2.5rem 1.5rem;
+    background-color: #FAF6EC;
+}
+
+.subtitulo-vintage, .etiqueta {
+    display: inline-block;
+    font-family: 'Courier New', monospace;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.85rem;
+    color: #A44A3F;
+    margin-bottom: 0.5rem;
 }
 
 .hero h2 {
-    font-size: 2.1rem;
-    color: #2E6F40;
+    font-size: 2.2rem;
+    color: #3A5A40;
     margin-bottom: 0.8rem;
 }
 
 .hero p {
     max-width: 580px;
     margin: 0 auto 1.5rem auto;
-    font-size: 1.05rem;
+    font-style: italic;
 }
 
 /* Botones */
 .btn, .btn-secundario {
     display: inline-block;
-    background-color: #D96B27;
-    color: white;
+    background-color: #A44A3F; /* Terracota vintage */
+    color: #FAF6EC;
     padding: 0.75rem 1.5rem;
     text-decoration: none;
-    border-radius: 6px;
+    font-family: 'Courier New', monospace;
+    text-transform: uppercase;
     font-weight: bold;
+    border: 1px solid #2F261D;
     transition: background-color 0.2s;
 }
 
@@ -89,12 +113,12 @@ body {
     width: 100%;
     text-align: center;
     margin-top: 1rem;
-    font-size: 0.9rem;
+    font-size: 0.85rem;
     padding: 0.6rem;
 }
 
 .btn:hover, .btn-secundario:hover {
-    background-color: #B8561A;
+    background-color: #2F261D;
 }
 
 /* Secciones */
@@ -104,97 +128,128 @@ body {
 }
 
 .section h2 {
-    color: #2E6F40;
+    color: #3A5A40;
     margin-bottom: 0.8rem;
-    font-size: 1.7rem;
+    font-size: 1.85rem;
 }
 
 .texto-centro {
-    max-width: 700px;
+    max-width: 680px;
     margin: 0 auto;
 }
 
-.bg-claro {
-    background-color: #F7F7F7;
+.bg-papel-oscuro {
+    background-color: #EAE0C8;
+    border-top: 2px solid #B0926A;
+    border-bottom: 2px solid #B0926A;
 }
 
-/* Tarjetas de mascotas */
+/* Tarjetas estilo postal antigua */
 .grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 1.5rem;
+    gap: 1.8rem;
     margin-top: 2rem;
     text-align: left;
 }
 
 .card {
-    background: white;
-    border: 1px solid #E0E0E0;
-    border-radius: 8px;
-    overflow: hidden;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    background-color: #FAF6EC;
+    border: 1px solid #B0926A;
+    padding: 10px;
+    box-shadow: 4px 4px 0px rgba(47, 38, 29, 0.15);
 }
 
 .card img {
     width: 100%;
-    height: 210px;
+    height: 205px;
     object-fit: cover;
     display: block;
+    filter: sepia(20%); /* Toque de foto antigua */
+    border: 1px solid #C5A880;
 }
 
 .card-body {
-    padding: 1.2rem;
+    padding: 1rem 0.4rem 0.4rem 0.4rem;
 }
 
 .tag {
     display: inline-block;
-    background-color: #E8F3EC;
-    color: #2E6F40;
+    font-family: 'Courier New', monospace;
+    background-color: #EAE0C8;
+    color: #3A5A40;
     font-size: 0.8rem;
     font-weight: bold;
-    padding: 0.2rem 0.6rem;
-    border-radius: 4px;
+    padding: 0.2rem 0.5rem;
+    border: 1px dashed #9C7E54;
     margin-bottom: 0.5rem;
 }
 
 .card h3 {
-    color: #222222;
+    color: #2F261D;
     margin-bottom: 0.4rem;
+    border-bottom: 1px dashed #C5A880;
+    padding-bottom: 0.3rem;
 }
 
-/* Cajas de ayuda */
+/* Cajas de ayuda y nota de requisitos */
 .grid-ayuda {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 1.2rem;
+    gap: 1.5rem;
     margin-top: 1.8rem;
 }
 
 .caja-ayuda {
-    background-color: #F4F1EA;
+    background-color: #FAF6EC;
     padding: 1.5rem;
-    border-radius: 8px;
+    border: 1px solid #B0926A;
 }
 
 .caja-ayuda h3 {
-    color: #2E6F40;
+    color: #3A5A40;
     margin-bottom: 0.5rem;
     font-size: 1.15rem;
 }
 
+.nota-requisitos {
+    margin-top: 2.5rem;
+    background-color: #FAF6EC;
+    border: 2px dashed #A44A3F;
+    padding: 1.2rem;
+    font-family: 'Courier New', monospace;
+    font-size: 0.9rem;
+}
+
+.nota-requisitos h3 {
+    font-family: Georgia, serif;
+    color: #A44A3F;
+    margin-bottom: 0.4rem;
+    font-size: 1.1rem;
+}
+
 /* Pie de página */
 .footer {
-    background-color: #263238;
-    color: white;
+    background-color: #2F261D;
+    color: #F4ECD8;
     text-align: center;
     padding: 3rem 0;
+    border-top: 4px double #C5A880;
 }
 
 .footer h2 {
+    color: #E6D3B3;
     margin-bottom: 0.8rem;
 }
 
 .footer p {
     margin-bottom: 0.4rem;
     font-size: 0.95rem;
+}
+
+.copyright {
+    margin-top: 1.5rem;
+    font-family: 'Courier New', monospace;
+    font-size: 0.8rem;
+    color: #B0926A;
 }
